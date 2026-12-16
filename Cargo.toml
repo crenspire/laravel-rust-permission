@@ -1,0 +1,22 @@
+[package]
+name = "crenspire-permission"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+repository = "https://github.com/crenspire/laravel-rust-permission"
+description = "Roles and permissions for Laravel Rust: roles, direct permissions, wildcards, a super admin role, policy abilities, route middleware, and query scopes."
+keywords = ["laravel", "permissions", "roles", "authorization", "rbac"]
+categories = ["web-programming", "authentication"]
+readme = "README.md"
+include = ["src/**", "database/**", "build.rs", "Cargo.toml", "README.md", "LICENSE"]
+
+[lib]
+name = "crenspire_permission"
+
+[dependencies]
+laravel-rust = { version = "0.3", default-features = false, features = ["database"] }
+thiserror = "2"
+
+[dev-dependencies]
+laravel-rust = { version = "0.3", default-features = false, features = ["database-sqlite"] }
