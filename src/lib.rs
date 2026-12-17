@@ -42,7 +42,7 @@
 //! | `PERMISSION_WILDCARDS` | `true` | Let `posts.*` or `*` cover more specific permissions. |
 //! | `PERMISSION_SUPER_ADMIN_ROLE` | none | A role whose holders pass every permission check. |
 //!
-//! The package targets Laravel Rust 0.3, which is in beta, and may need changes when the framework
+//! The package targets Laravel Rust 0.4, which is in beta, and may need changes when the framework
 //! releases breaking changes.
 
 #![warn(missing_docs)]
